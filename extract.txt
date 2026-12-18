@@ -1,0 +1,1 @@
+Automated script to fetch the chart from GA6, parse date codes and values, and submit the JSON report to GitHub.
