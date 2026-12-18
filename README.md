@@ -1,1 +1,3 @@
-# tds-2026-sep-ga6-q2-1797629400
+# TDS GA6 Question 2: The chart without a CSV
+
+Automated solution to fetch, parse, and submit the chart report.
